@@ -7,3 +7,4 @@ local/stop.now
 # the inputs folders (images and snapshot sets stay out of git)
 image/
 set/
+config.bat
